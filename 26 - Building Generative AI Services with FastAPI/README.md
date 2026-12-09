@@ -2,7 +2,7 @@
 
 ![](./book.webp)
 
-[Codigo del libro aqui](https://github.com/NicolasJoseGula/Book-AI-Code/tree/main/Building%20Generative%20Services%20with%20FastAPI)
+[Codigo del libro aqui](https://github.com/Elp314d0/Book-AI-Code/tree/main/Building%20Generative%20Services%20with%20FastAPI)
 
 ¿Listo para crear aplicaciones de nivel profesional con IA generativa? Esta guía práctica te acompaña en el diseño e implementación de servicios de IA utilizando el framework web FastAPI. Aprende a integrar modelos que procesan texto, imágenes, audio y video, interactuando sin problemas con bases de datos, sistemas de archivos, sitios web y API. Ya seas desarrollador web, científico de datos o ingeniero de DevOps, este libro te brinda las herramientas para crear aplicaciones de IA escalables y en tiempo real.
 
